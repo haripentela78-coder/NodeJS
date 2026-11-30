@@ -30,11 +30,13 @@ while (x > 0)
 
 // Sum of positive numbers by using do while statement    
 
-// const prompt= require('prompt-sync')();
-let a = 0, s = 0;
+ //const prompt= require('prompt-sync')();
+let a = Number(prompt("Enter the value for a : "));
+let s = 0;
 do{
-    s += a;
-    a = parseInt(prompt(`Enter the value of a :`));
+     if (a>=0)
+     { s += a; }
+    a = parseInt(prompt(`Enter the value for  a to add sum :`));
     
 }
 while (a >= 0)
