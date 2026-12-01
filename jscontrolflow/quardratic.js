@@ -8,8 +8,8 @@ let disc =  b*b - 4*a*c
 
 if (disc > 0)
 {
-    let root1 = -b + Math.sqrt(disc) / (2*a);
-    let root2 = -b - Math.sqrt(disc) / (2*a);
+    let root1 = (-b + Math.sqrt(disc)) / (2*a);
+    let root2 = (-b - Math.sqrt(disc)) / (2*a);
     console.log(`The roots of quardratic equation are ${root1} and ${root2}`);
 }
 else if (disc == 0)
